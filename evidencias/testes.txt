@@ -1,0 +1,12 @@
+test_amostra (test_analisar.Testes.test_amostra) ... ok
+test_contas_distintas (test_analisar.Testes.test_contas_distintas) ... ok
+test_expiracao (test_analisar.Testes.test_expiracao) ... ok
+test_limite_inclusivo_e_ordem (test_analisar.Testes.test_limite_inclusivo_e_ordem) ... ok
+test_origens_e_servicos_separados (test_analisar.Testes.test_origens_e_servicos_separados) ... ok
+test_resultado_invalido (test_analisar.Testes.test_resultado_invalido) ... ok
+test_sucesso_isolado_apos_erro (test_analisar.Testes.test_sucesso_isolado_apos_erro) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

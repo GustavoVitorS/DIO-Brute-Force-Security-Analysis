@@ -1,0 +1,10 @@
+Original (u06 às 09:04:36) | 14 eventos | 4 alertas
+09:00:40 | FTP | 192.0.2.10 | u01 | 3 falhas na conta
+09:02:30 | WEB | 192.0.2.20 | u02 | 3 falhas na conta
+09:02:45 | WEB | 192.0.2.20 | u02 | sucesso após falhas
+09:04:36 | SMB | 192.0.2.30 | grupo | 4 contas com falha
+
+Experimental (u06 às 09:05:01) | 14 eventos | 3 alertas
+09:00:40 | FTP | 192.0.2.10 | u01 | 3 falhas na conta
+09:02:30 | WEB | 192.0.2.20 | u02 | 3 falhas na conta
+09:02:45 | WEB | 192.0.2.20 | u02 | sucesso após falhas

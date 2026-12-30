@@ -1,0 +1,5 @@
+14 eventos sintéticos | 4 alertas | janela de 60 s
+09:00:40 | FTP | 192.0.2.10 | u01 | 3 falhas na conta
+09:02:30 | WEB | 192.0.2.20 | u02 | 3 falhas na conta
+09:02:45 | WEB | 192.0.2.20 | u02 | sucesso após falhas
+09:04:36 | SMB | 192.0.2.30 | grupo | 4 contas com falha
